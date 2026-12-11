@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>无界航行工作室 | Beyond Horizon Studio</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #f8faf9;
+  color: #234640;
+  font-family: "Microsoft YaHei", Arial, sans-serif;
+  line-height: 1.8;
+}
+header {
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background: white;
+  border-bottom: 1px solid #e0e9e5;
+}
+.brand {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+nav a {
+  color: #547d79;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 13px;
+}
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #edf3f1;
+}
+.logo {
+  width: 125px;
+  height: 125px;
+}
+.english {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #547d79;
+}
+h1 {
+  font-size: clamp(30px, 6vw, 52px);
+  letter-spacing: 5px;
+  margin: 20px 0 8px;
+}
+.slogan {
+  color: #547d79;
+  letter-spacing: 2px;
+}
+.button {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 10px 28px;
+  background: #547d79;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 24px;
+}
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.card {
+  background: white;
+  border: 1px solid #dce7e2;
+  border-radius: 12px;
+  padding: 24px;
+}
+.card h3 {
+  margin-top: 0;
+  color: #547d79;
+}
+.card p {
+  font-size: 14px;
+  color: #657b76;
+}
+.log {
+  background: #edf3f1;
+  border-left: 4px solid #547d79;
+  padding: 22px;
+  border-radius: 6px;
+}
+small {
+  color: #547d79;
+  letter-spacing: 1px;
+}
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  border-top: 1px solid #dce7e2;
+  font-size: 12px;
+  color: #657b76;
+}
+@media (max-width: 550px) {
+  .grid { grid-template-columns: 1fr; }
+  header { gap: 10px; }
+  .hero { padding: 45px 15px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">BEYOND HORIZON</div>
+  <nav>
+    <a href="#about">关于我们</a>
+    <a href="#projects">探索方向</a>
+    <a href="#journal">航行日志</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <svg class="logo" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="49"
+      fill="none" stroke="#547d79"
+      stroke-width="0.8" opacity="0.5"/>
+    <circle cx="60" cy="60" r="40"
+      fill="none" stroke="#547d79"
+      stroke-width="0.7" opacity="0.3"/>
+    <path d="M60 5V15 M60 105V115
+      M5 60H15 M105 60H115"
+      stroke="#547d79" stroke-width="1.5"/>
+    <path d="M60 19 L92 84 L60 70 L28 84 Z"
+      fill="#547d79"/>
+    <path d="M60 19 L60 70 L28 84 Z"
+      fill="#92b6ad"/>
+    <path d="M13 94 Q36 86 60 94 T107 94"
+      stroke="#547d79" stroke-width="2"
+      fill="none"/>
+  </svg>
+  <div class="english">BEYOND HORIZON STUDIO</div>
+  <h1>无界航行工作室</h1>
+  <p class="slogan">不设职业边界，不止一种可能。</p>
+  <a class="button" href="#projects">开启探索</a>
+</div>
+
+<section id="about">
+  <h2>关于我们 / About</h2>
+  <p>
+    无界航行工作室成立于2026年12月11日。
+    我们致力于探索互联网技术、独立开发、
+    数字产品与多元商业模式。
+  </p>
+  <p>
+    以好奇心为起点，以实践为方法，
+    以独立与自由为长期目标。
+  </p>
+</section>
+
+<section id="projects">
+  <h2>探索方向 / Exploration</h2>
+  <div class="grid">
+    <div class="card">
+      <small>01 / DEVELOPMENT</small>
+      <h3>独立开发</h3>
+      <p>借助技术与人工智能，创造实用的互联网工具。</p>
+    </div>
+    <div class="card">
+      <small>02 / PRODUCTS</small>
+      <h3>数字产品</h3>
+      <p>探索能够重复销售与持续创造价值的产品。</p>
+    </div>
+    <div class="card">
+      <small>03 / AUTOMATION</small>
+      <h3>自动化生产</h3>
+      <p>减少重复劳动，建立高效率的个人生产系统。</p>
+    </div>
+    <div class="card">
+      <small>04 / GLOBAL BUSINESS</small>
+      <h3>全球商业</h3>
+      <p>突破信息边界，探索跨地域的商业机会。</p>
+    </div>
+  </div>
+</section>
+
+<section id="journal">
+  <h2>航行日志 / Journal</h2>
+  <div class="log">
+    <small>2026.12.11 · DAY 001</small>
+    <h3>无界航行，正式启程。</h3>
+    <p>工作室正式成立，第一个互联网项目启动。</p>
+    <p>从零开始，探索无限可能。</p>
+  </div>
+</section>
+
+<footer>
+  <p>EXPLORE · CREATE · FREEDOM</p>
+  <p>© 2026 Beyond Horizon Studio</p>
+</footer>
+
+</body>
+</html>
